@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Lab 3 Part 1: Deploying using Google Kubernetes Engine
 
 After creating the web application, it has to be deployed. This web application will be containerized into a **Docker image**. Then, the container would be deployed over the **Google Cloud Platform (GCP)** using a container orchestrating tool (**Kubernetes**).
@@ -344,3 +345,6 @@ In this section, the MySQL image will be deployed over the GKE cluster using YAM
    - Make sure to show the IP of your application in the terminal and the launching of the IP URL in the browser.
 
 **Note**: Delete the running deployments and services after you have submitted to avoid consuming credits.
+=======
+# SOFE3980U-Lab3
+>>>>>>> ea2925eda104f648fd43eeb072d23638c46ff06e
